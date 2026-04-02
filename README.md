@@ -4,7 +4,7 @@ Welcome to the **Trishul Dashboard** repository. This is a high-performance, rea
 
 Designed with a robust web-based architecture, this dashboard excels at ingesting raw serial telemetry streams and rendering them through a comprehensive, fully interactive UI built using modern web libraries.
 
-## 🌟 Key Features
+## 🌟 Key Feature(s)
 
 ### 1. 📡 Real-Time Telemetry & Data Visualization
 - **Live Graphing:** Utilizes **Chart.js** for high-frequency plotting of Altitude, Pressure, Temperature, Voltage, and Gyroscope data against time.
